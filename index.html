@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherX | Live Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="weather-background" id="weatherBackground">
+        <div class="sun"></div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="stars"></div>
+    </div>
+
+    <main class="app-container">
+
+        <header class="navbar">
+            <h2>🌤️ WeatherX</h2>
+            <span>LIVE WEATHER</span>
+        </header>
+
+        <section class="search-section">
+            <h1>Discover Your Weather</h1>
+            <p>Real-time weather updates, wherever you are.</p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search your city..."
+                >
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <button class="location-btn" id="locationBtn">
+                📍 Use My Current Location
+            </button>
+        </section>
+
+        <section class="weather-card">
+
+            <div class="location-info">
+                <h2 id="cityName">Your Location</h2>
+                <p id="date">Getting weather...</p>
+            </div>
+
+            <div class="main-weather">
+                <div class="weather-icon" id="weatherIcon">🌤️</div>
+                <div>
+                    <h1 id="temperature">--°C</h1>
+                    <p id="description">Waiting for weather</p>
+                </div>
+            </div>
+
+            <div class="weather-details">
+
+                <div class="detail-box">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌡️</span>
+                    <p>Feels Like</p>
+                    <h3 id="feelsLike">--°C</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="forecast-section">
+            <h2>5-Day Forecast</h2>
+
+            <div class="forecast-container" id="forecast">
+                <p>Weather forecast will appear here.</p>
+            </div>
+        </section>
+
+        <p class="status-message" id="status"></p>
+
+        <footer>
+            <p>© 2026 WeatherX | Built with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
